@@ -1,0 +1,45 @@
+
+from enum import StrEnum
+
+
+class ItemStatus(StrEnum):
+  ACTIVE = "active"
+  UNAVAILABLE = "unavailable"
+  TERMINATE = "terminate"
+
+class TransactionType(StrEnum):
+  MAINTENANCE = "MAINTENANCE"
+  PURCHASE = "PURCHASE"
+  PURCHASE_RETURN = "PURCHASE_RETURN"
+  BORROW = "BORROW"
+  RETURN = "RETURN"
+  USAGE = "USAGE"
+  TRANSFER = "TRANSFER"
+  ADJUSTMENT = "ADJUSTMENT"
+  WRITE_OFF = "WRITE_OFF"
+  SALE = "SALE"
+  ASSEMBLY = "ASSEMBLY"
+  DISASSEMBLY = "DISASSEMBLY"
+  SEND_BACK = "SEND_BACK"
+
+class TransactionOperation(StrEnum):
+  IN_ = "IN"
+  OUT = "OUT"
+  INTERNAL = "INTERNAL"
+
+class PurchaseStatus(StrEnum):
+  DRAFT = "DRAFT"
+  PENDING = "PENDING"
+  PARTIAL = "PARTIAL"
+  RECEIVED = "RECEIVED"
+  CANCELLED = "CANCELLED"
+  RETURNED = "RETURNED"
+  PARTIAL_RETURN = "PARTIAL_RETURN"
+
+class TransformType(StrEnum):
+  ASSEMBLE = "ASSEMBLE"
+  DISASSEMBLE = "DISASSEMBLE"
+
+
+
+
